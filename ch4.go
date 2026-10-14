@@ -103,4 +103,5 @@ func main() {
 // Most of the time, the for-range format will be used
 // the bset time to use the complete C-style for loop is when iteration is not starting from the first to last element in the compound type.
 //
-//
+// A break statement is not needed inside the switch cases to break out a case, it should only be used when  breaking out of a loop with a label
+// A blank switch stat doesn't specify the value being compared against. Unlike a regular switch that checks for equality, a blank switch allows boolean comparison for the cases.
