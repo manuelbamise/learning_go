@@ -74,6 +74,11 @@ func main() {
 			fmt.Println(i, " is even")
 		case 3:
 			fmt.Println(i, " is divisible by 3 but not 2")
+		case 7:
+			fmt.Println("exit loop")
+			break
+		default:
+			fmt.Println(i, " is boring")
 
 		}
 	}
