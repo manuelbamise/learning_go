@@ -1,9 +1,5 @@
 package main
 
-import (
-	"fmt"
-)
-
 func main() {
 	// x := 10
 	// if x > 5 {
@@ -68,20 +64,22 @@ func main() {
 	// 	}
 	// }
 	//
-	for i := range 10 {
-		switch i {
-		case 0, 2, 4, 6:
-			fmt.Println(i, " is even")
-		case 3:
-			fmt.Println(i, " is divisible by 3 but not 2")
-		case 7:
-			fmt.Println("exit loop")
-			break
-		default:
-			fmt.Println(i, " is boring")
+	// loop:
+	// 	for i := range 10 {
+	// 		switch i {
+	// 		case 0, 2, 4, 6:
+	// 			fmt.Println(i, " is even")
+	// 		case 3:
+	// 			fmt.Println(i, " is divisible by 3 but not 2")
+	// 		case 7:
+	// 			fmt.Println("exit loop")
+	// 			break loop
+	// 		default:
+	// 			fmt.Println(i, " is boring")
+	//
+	// 		}
+	// 	}
 
-		}
-	}
 	// fmt.Println("Hello, world!")
 }
 
