@@ -1,5 +1,7 @@
 package main
 
+import "fmt"
+
 func main() {
 	// x := 10
 	// if x > 5 {
@@ -79,6 +81,17 @@ func main() {
 	//
 	// 		}
 	// 	}
+	words := []string{"hi", "salutations", "hello"}
+	for _, word := range words {
+		switch wordlen := len(word); {
+		case wordlen < 5:
+			fmt.Println(word, "is a short word!")
+		case wordlen > 10:
+			fmt.Println(word, "is a long word!")
+		default:
+			fmt.Println(word, "is exactly the right length")
+		}
+	}
 
 	// fmt.Println("Hello, world!")
 }
