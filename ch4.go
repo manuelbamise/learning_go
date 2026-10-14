@@ -68,7 +68,16 @@ func main() {
 	// 	}
 	// }
 	//
-	fmt.Println("Hello, world!")
+	for i := range 10 {
+		switch i {
+		case 0, 2, 4, 6:
+			fmt.Println(i, " is even")
+		case 3:
+			fmt.Println(i, " is divisible by 3 but not 2")
+
+		}
+	}
+	// fmt.Println("Hello, world!")
 }
 
 // NOTES
