@@ -81,19 +81,19 @@ func main() {
 	//
 	// 		}
 	// 	}
-	words := []string{"hi", "salutations", "hello"}
-	for _, word := range words {
-		switch wordlen := len(word); {
-		case wordlen < 5:
-			fmt.Println(word, "is a short word!")
-		case wordlen > 10:
-			fmt.Println(word, "is a long word!")
-		default:
-			fmt.Println(word, "is exactly the right length")
-		}
-	}
+	// words := []string{"hi", "salutations", "hello"}
+	// for _, word := range words {
+	// 	switch wordlen := len(word); {
+	// 	case wordlen < 5:
+	// 		fmt.Println(word, "is a short word!")
+	// 	case wordlen > 10:
+	// 		fmt.Println(word, "is a long word!")
+	// 	default:
+	// 		fmt.Println(word, "is exactly the right length")
+	// 	}
+	// }
 
-	// fmt.Println("Hello, world!")
+	fmt.Println("Hello, world!")
 }
 
 // NOTES
@@ -118,3 +118,4 @@ func main() {
 //
 // A break statement is not needed inside the switch cases to break out a case, it should only be used when  breaking out of a loop with a label
 // A blank switch stat doesn't specify the value being compared against. Unlike a regular switch that checks for equality, a blank switch allows boolean comparison for the cases.
+// A switch indicates there's a relationship between values or comparisons in each case
