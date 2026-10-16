@@ -1,6 +1,8 @@
 package main
 
-import "fmt"
+import (
+	"fmt"
+)
 
 func main() {
 	// x := 10
@@ -119,3 +121,4 @@ func main() {
 // A break statement is not needed inside the switch cases to break out a case, it should only be used when  breaking out of a loop with a label
 // A blank switch stat doesn't specify the value being compared against. Unlike a regular switch that checks for equality, a blank switch allows boolean comparison for the cases.
 // A switch indicates there's a relationship between values or comparisons in each case
+// blank switches should be favored over if/else chains
