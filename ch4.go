@@ -1,9 +1,6 @@
 package main
 
-import (
-	"fmt"
-	"math/rand"
-)
+import "fmt"
 
 func main() {
 	// x := 10
@@ -95,50 +92,58 @@ func main() {
 	// 		fmt.Println(word, "is exactly the right length")
 	// 	}
 	// }
+	//
+	// intSlice := []int{}
+	//
+	// for range 100 {
+	// 	newRandomNumber := rand.Intn(100)
+	// 	intSlice = append(intSlice, newRandomNumber)
+	// }
+	//
+	// fmt.Println(len(intSlice))
+	// fmt.Println(intSlice)
+	//
+	// for _, num := range intSlice {
+	// 	// if num%3 == 0 && num%2 == 0 {
+	// 	// 	fmt.Println(num, "Six!")
+	// 	// 	continue
+	// 	// }
+	// 	//
+	// 	// if num%3 == 0 {
+	// 	// 	fmt.Println(num, "Three!")
+	// 	// 	continue
+	// 	// }
+	// 	//
+	// 	// if num%2 == 0 {
+	// 	// 	fmt.Println(num, "Two!")
+	// 	// 	continue
+	// 	// }
+	// 	//
+	// 	// fmt.Println(num, "Never mind")
+	//
+	// 	switch {
+	// 	case num%3 == 0:
+	// 		fmt.Println(num, "Three!")
+	// 	case num%2 == 0:
+	// 		fmt.Println(num, "Two!")
+	// 	case num%3 == 0 && num%2 == 0:
+	// 		fmt.Println(num, "Six!")
+	// 	default:
+	// 		fmt.Println(num, "Never mind")
+	//
+	// 	}
+	//
+	// }
+	//
 
-	intSlice := []int{}
-
-	for range 100 {
-		newRandomNumber := rand.Intn(100)
-		intSlice = append(intSlice, newRandomNumber)
-	}
-
-	fmt.Println(len(intSlice))
-	fmt.Println(intSlice)
-
-	for _, num := range intSlice {
-		// if num%3 == 0 && num%2 == 0 {
-		// 	fmt.Println(num, "Six!")
-		// 	continue
-		// }
-		//
-		// if num%3 == 0 {
-		// 	fmt.Println(num, "Three!")
-		// 	continue
-		// }
-		//
-		// if num%2 == 0 {
-		// 	fmt.Println(num, "Two!")
-		// 	continue
-		// }
-		//
-		// fmt.Println(num, "Never mind")
-
-		switch {
-		case num%3 == 0:
-			fmt.Println(num, "Three!")
-		case num%2 == 0:
-			fmt.Println(num, "Two!")
-		case num%3 == 0 && num%2 == 0:
-			fmt.Println(num, "Six!")
-		default:
-			fmt.Println(num, "Never mind")
-
-		}
-
-	}
-
-	// fmt.Println("Hello, world!")
+	// var total int
+	//
+	// for i := range 10 {
+	// 	total := +i
+	// 	fmt.Println(total)
+	// }
+	//
+	fmt.Println("Hello, world!")
 }
 
 // NOTES
