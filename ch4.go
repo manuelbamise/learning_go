@@ -96,8 +96,6 @@ func main() {
 	// 	}
 	// }
 
-	// fmt.Println("Hello, world!")
-
 	intSlice := []int{}
 
 	for range 100 {
@@ -107,6 +105,40 @@ func main() {
 
 	fmt.Println(len(intSlice))
 	fmt.Println(intSlice)
+
+	for _, num := range intSlice {
+		// if num%3 == 0 && num%2 == 0 {
+		// 	fmt.Println(num, "Six!")
+		// 	continue
+		// }
+		//
+		// if num%3 == 0 {
+		// 	fmt.Println(num, "Three!")
+		// 	continue
+		// }
+		//
+		// if num%2 == 0 {
+		// 	fmt.Println(num, "Two!")
+		// 	continue
+		// }
+		//
+		// fmt.Println(num, "Never mind")
+
+		switch {
+		case num%3 == 0:
+			fmt.Println(num, "Three!")
+		case num%2 == 0:
+			fmt.Println(num, "Two!")
+		case num%3 == 0 && num%2 == 0:
+			fmt.Println(num, "Six!")
+		default:
+			fmt.Println(num, "Never mind")
+
+		}
+
+	}
+
+	// fmt.Println("Hello, world!")
 }
 
 // NOTES
