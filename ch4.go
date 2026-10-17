@@ -2,6 +2,7 @@ package main
 
 import (
 	"fmt"
+	"math/rand"
 )
 
 func main() {
@@ -95,7 +96,17 @@ func main() {
 	// 	}
 	// }
 
-	fmt.Println("Hello, world!")
+	// fmt.Println("Hello, world!")
+
+	intSlice := []int{}
+
+	for range 100 {
+		newRandomNumber := rand.Intn(100)
+		intSlice = append(intSlice, newRandomNumber)
+	}
+
+	fmt.Println(len(intSlice))
+	fmt.Println(intSlice)
 }
 
 // NOTES
@@ -126,3 +137,4 @@ func main() {
 // Golang has a goto statement. It's execution is a lot different from others
 // the goto statement specifies a labelled line of code and execution jumps to it.
 // However, variable declaration can not be jumped over and jumps into innner or parallel blocks are not allowed.
+// goto statments should be avoided but there are rare cases where the use of it improves code readability
