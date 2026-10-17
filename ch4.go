@@ -122,3 +122,7 @@ func main() {
 // A blank switch stat doesn't specify the value being compared against. Unlike a regular switch that checks for equality, a blank switch allows boolean comparison for the cases.
 // A switch indicates there's a relationship between values or comparisons in each case
 // blank switches should be favored over if/else chains
+//
+// Golang has a goto statement. It's execution is a lot different from others
+// the goto statement specifies a labelled line of code and execution jumps to it.
+// However, variable declaration can not be jumped over and jumps into innner or parallel blocks are not allowed.
