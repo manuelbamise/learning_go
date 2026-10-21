@@ -4,18 +4,18 @@ import (
 	"fmt"
 )
 
-func addNums(n ...int) []int {
-
-	output := make([]int, 0, len(n))
-	output = append(output, n...)
-
-	return output
-}
+//
+// func addNums(n ...int) []int {
+//
+// 	output := make([]int, 0, len(n))
+// 	output = append(output, n...)
+//
+// 	return output
+// }
 
 func main() {
 	// Variable parameters
-
-	fmt.Println(addNums([]int{1, 2, 3, 4, 5, 6, 7, 8, 9, 0}...))
+	// fmt.Println(addNums([]int{1, 2, 3, 4, 5, 6, 7, 8, 9, 0}...))
 
 	fmt.Println("Hello world!")
 
