@@ -43,3 +43,6 @@ func main() {
 // All named return values should be enclosed in parantheses.
 // Go assigns whatever is returned from a func to the named parameters, even if the parameters have been assigned another value..
 // Never use blank returns inside funcs
+
+// Functions can also be passed as values.., the function signature can be used to create a function variable which can  be assigned any function with the same number of parameter and return types
+// the zero value for a function variable is nil
