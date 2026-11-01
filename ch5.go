@@ -18,6 +18,7 @@ import (
 //		}
 //		return num / denum, num % denum, nil
 //	}
+
 func main() {
 	// Variable parameters
 	// fmt.Println(addNums([]int{1, 2, 3, 4, 5, 6, 7, 8, 9, 0}...))
@@ -39,3 +40,6 @@ func main() {
 // Go allows for multiple return values from funcs
 // multiple return values should be assigned to the equivalent variable
 // Just like with the for range loops.., values that don't want to be used from a func that returns multiple values can be assigned to an underscore(_)
+// All named return values should be enclosed in parantheses.
+// Go assigns whatever is returned from a func to the named parameters, even if the parameters have been assigned another value..
+// Never use blank returns inside funcs
