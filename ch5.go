@@ -27,13 +27,14 @@ func main() {
 	// 	fmt.Println(err)
 	// }
 	//
+	var newVar string
 
-	newVar := func(j string) string {
-		return j
-	}
+	func(j string) {
+		newVar = j
+	}("This is the anon func being called immediately")
 
 	// fmt.Println("Hello, world")
-	fmt.Println(newVar("Is this the new Hello wordl??"))
+	fmt.Println(newVar)
 
 }
 
