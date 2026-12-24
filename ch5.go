@@ -27,14 +27,14 @@ func main() {
 	// 	fmt.Println(err)
 	// }
 	//
-	var newVar string
+	// var newVar string
+	//
+	// func(j string) {
+	// 	newVar = j
+	// }("This is the anon func being called immediately")
+	// fmt.Println(newVar)
 
-	func(j string) {
-		newVar = j
-	}("This is the anon func being called immediately")
-
-	// fmt.Println("Hello, world")
-	fmt.Println(newVar)
+	fmt.Println("Hello, world")
 
 }
 
@@ -59,3 +59,8 @@ func main() {
 // 	var opMap = map[string] func(int,int)int{}...
 // 	we can have a type opFuncType func(int,int)int
 // 	then var opMap = map[string] opFuncType{}
+
+// Since package scope variables can be declared, package scope variables that are assigned anonnymous Functions can also be declared
+
+// A closure is a function within a function that can access and modify variables within the outer scope(outer function), even after the outer function has finished executing.
+// A closure can also both be passed as a parameter to  and returned from another function
