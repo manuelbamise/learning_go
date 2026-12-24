@@ -27,7 +27,13 @@ func main() {
 	// 	fmt.Println(err)
 	// }
 	//
-	fmt.Println("Hello, world")
+
+	newVar := func(j string) string {
+		return j
+	}
+
+	// fmt.Println("Hello, world")
+	fmt.Println(newVar("Is this the new Hello wordl??"))
 
 }
 
@@ -46,3 +52,9 @@ func main() {
 
 // Functions can also be passed as values.., the function signature can be used to create a function variable which can  be assigned any function with the same number of parameter and return types
 // the zero value for a function variable is nil
+
+// The type keyword can also be used to create a function type
+// Instead of writing :
+// 	var opMap = map[string] func(int,int)int{}...
+// 	we can have a type opFuncType func(int,int)int
+// 	then var opMap = map[string] opFuncType{}
