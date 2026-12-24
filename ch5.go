@@ -64,3 +64,5 @@ func main() {
 
 // A closure is a function within a function that can access and modify variables within the outer scope(outer function), even after the outer function has finished executing.
 // A closure can also both be passed as a parameter to  and returned from another function
+
+// Go is a call by value language.. i.e when a parameter is provided to a function,Go always makes a copy of the value.
