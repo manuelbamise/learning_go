@@ -34,7 +34,25 @@ func main() {
 	// }("This is the anon func being called immediately")
 	// fmt.Println(newVar)
 
-	fmt.Println("Hello, world")
+	// fmt.Println("Hello, world")
+	var calculationInput = "hello"
+	var sliceOfSymbols = []string{"+", "-", "*", "/"}
+
+	var leftHandValue string
+	var rightHandValue string
+
+	for _, item := range calculationInput {
+		itemStr := string(item)
+		fmt.Println(itemStr)
+
+		for itemSymbol := range sliceOfSymbols {
+			if itemStr == string(itemSymbol) {
+				leftHandValue += itemStr
+			}
+
+			leftHandValue += itemStr
+		}
+	}
 
 }
 
