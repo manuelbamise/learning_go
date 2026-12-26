@@ -1,12 +1,6 @@
 package main
 
-import (
-	"errors"
-	"fmt"
-	"io"
-	"log"
-	"os"
-)
+import "fmt"
 
 // func addNums(n ...int) []int {
 //
@@ -96,41 +90,52 @@ func main() {
 	//
 	// 	fmt.Println(result)
 	// }
-	data, err := fileLen("./ch1.txt")
-	if err != nil {
-		log.Fatal(err)
-	}
-	fmt.Println(data)
+	// 	data, err := fileLen("./ch1.txt")
+	// 	if err != nil {
+	// 		log.Fatal(err)
+	// 	}
+	// 	fmt.Println(data)
+	helloPrefixer := prefixer("Hello ")
 
+	fmt.Println(helloPrefixer("Bob"))
+	fmt.Println(helloPrefixer("Damian"))
+	fmt.Println(helloPrefixer("Helen"))
 }
 
-func fileLen(name string) (int, error) {
-	file, err := os.Open(name)
-	if err != nil {
-		log.Fatal(err)
+func prefixer(input string) func(string) string {
+
+	return func(s string) string {
+		return input + s
 	}
-	defer file.Close()
-
-	var returnData int
-
-	data := make([]byte, 2048)
-	for {
-		count, err := file.Read(data)
-		if err != nil {
-			if err != io.EOF {
-				log.Fatal(err)
-				return 0, errors.New("Error counting bytes")
-			}
-			break
-		}
-
-		returnData, err = os.Stdout.Write(data[:count])
-		if err != nil {
-			log.Fatal(err)
-		}
-	}
-	return returnData, nil
 }
+
+//
+// func fileLen(name string) (int, error) {
+// 	file, err := os.Open(name)
+// 	if err != nil {
+// 		log.Fatal(err)
+// 	}
+// 	defer file.Close()
+//
+// 	var returnData int
+//
+// 	data := make([]byte, 2048)
+// 	for {
+// 		count, err := file.Read(data)
+// 		if err != nil {
+// 			if err != io.EOF {
+// 				log.Fatal(err)
+// 				return 0, errors.New("Error counting bytes")
+// 			}
+// 			break
+// 		}
+//
+// 		returnData, err = os.Stdout.Write(data[:count])
+// 		if err != nil {
+// 			log.Fatal(err)
+// 		}
+// 	}
+// 	return returnData, nil
 
 // NOTES
 // Golang  doesn't support named and optional parameters.
