@@ -1,7 +1,9 @@
 package main
 
 import (
+	"errors"
 	"fmt"
+	"strconv"
 )
 
 // func addNums(n ...int) []int {
@@ -19,6 +21,16 @@ import (
 //		return num / denum, num % denum, nil
 //	}
 
+func add(i int, j int) (int, error) { return i + j, nil }
+func sub(i int, j int) (int, error) { return i - j, nil }
+func mul(i int, j int) (int, error) { return i * j, nil }
+func div(i int, j int) (int, error) {
+	if j == 0 {
+		return 0, errors.New("division by zero error")
+	}
+	return i / j, nil
+}
+
 func main() {
 	// Variable parameters
 	// fmt.Println(addNums([]int{1, 2, 3, 4, 5, 6, 7, 8, 9, 0}...))
@@ -35,25 +47,53 @@ func main() {
 	// fmt.Println(newVar)
 
 	// fmt.Println("Hello, world")
-	var calculationInput = "hello"
-	var sliceOfSymbols = []string{"+", "-", "*", "/"}
-
-	var leftHandValue string
-	var rightHandValue string
-
-	for _, item := range calculationInput {
-		itemStr := string(item)
-		fmt.Println(itemStr)
-
-		for itemSymbol := range sliceOfSymbols {
-			if itemStr == string(itemSymbol) {
-				leftHandValue += itemStr
-			}
-
-			leftHandValue += itemStr
-		}
+	// var calculationInput = "hello"
+	// var sliceOfSymbols = []string{"+", "-", "*", "/"}
+	//
+	var opMap = map[string]func(int, int) (int, error){
+		"+": add,
+		"-": sub,
+		"*": mul,
+		"/": div,
 	}
+	expressions := [][]string{
+		{"2", "+", "3"},
+		{"2", "-", "3"},
+		{"2", "*", "3"},
+		{"2", "/", "3"},
+		{"2", "%", "3"},
+		{"5", "/", "0"},
+	}
+	for _, expression := range expressions {
+		if len(expression) != 3 {
+			fmt.Println("invalid expression:", expression)
+			continue
+		}
+		p1, err := strconv.Atoi(expression[0])
+		if err != nil {
+			fmt.Println(err)
+			continue
+		}
+		op := expression[1]
+		opFunc, ok := opMap[op]
+		if !ok {
+			fmt.Println("unsupported operator:", op)
+			continue
+		}
+		p2, err := strconv.Atoi(expression[2])
+		if err != nil {
+			fmt.Println(err)
+			continue
+		}
+		result, err := opFunc(p1, p2)
+		if err != nil {
 
+			fmt.Println("Error processing:", err)
+			return
+		}
+
+		fmt.Println(result)
+	}
 }
 
 // NOTES
